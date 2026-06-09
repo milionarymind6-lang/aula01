@@ -1,0 +1,10 @@
+crie nome de 10 alunos aleatorios
+Pedro lucas
+Ana beatriz
+Maria clara
+Clara cristina
+Melissa karen
+maria socorro
+tamiris rocha
+kaua silva
+francisca oliveira
